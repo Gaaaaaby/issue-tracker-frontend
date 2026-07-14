@@ -18,10 +18,11 @@ Run `ng build` to build the project. The build artifacts will be stored in the `
 
 - Para Firebase Hosting:
   1. `npm install`
-  2. `npm run build`
-  3. `firebase login`
-  4. `firebase use --add`
-  5. `firebase deploy --only hosting`
+  2. Actualiza `frontend/src/assets/env.js` con la URL de tu backend de producción.
+  3. `npm run build`
+  4. `firebase login`
+  5. `firebase use --add`
+  6. `firebase deploy --only hosting`
 
 - Para Cloud Run:
   1. `docker build -t gcr.io/PROJECT_ID/issue-tracker-frontend:latest .`

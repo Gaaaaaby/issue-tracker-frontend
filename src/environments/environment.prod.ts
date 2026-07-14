@@ -1,4 +1,6 @@
+const env = (window as any).__env || {};
+
 export const environment = {
   production: true,
-  apiUrl: 'https://your-backend-url.example.com'
+  apiUrl: env.apiUrl || 'https://your-backend-url.example.com'
 };
